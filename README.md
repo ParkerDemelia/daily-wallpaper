@@ -4,7 +4,8 @@ i was tired of the default mac wallpapers, so i built a simple API that serves a
 
 Paintings come from the [Art Institute of Chicago](https://www.artic.edu/open-access) (CC0 public domain). Everyone gets the same painting on the same day; it switches at midnight Eastern, and nothing repeats until the whole list has cycled.
 
-**Get my shortcut:** [Daily Art Wallpaper on iCloud](SHORTCUT_LINK_HERE)
+**Get my shortcut:**  For [Mac](https://www.icloud.com/shortcuts/c0c01679fa7a423f92701e1ea0c7d66c)
+and [iPhone](https://www.icloud.com/shortcuts/b8066f8a01594e0b85a759243f211c31)
 
 ---
 
@@ -16,10 +17,7 @@ Replace `wallpaper.example.com` with the deployment URL (mine: `DEPLOYMENT_URL_H
 | --- | --- |
 | `/iphone.jpg` | Today's iPhone (portrait) wallpaper |
 | `/mac.jpg` | Today's Mac (landscape) wallpaper |
-| `/random/iphone.jpg` | A random iPhone wallpaper, different each time |
-| `/random/mac.jpg` | A random Mac wallpaper |
 | `/` | JSON for today: title, artist, year, medium, link to the artwork |
-| `/random` | JSON for a random pick |
 
 Add `?date=YYYY-MM-DD` to any of the daily URLs to get the painting for a different day.
 
@@ -28,14 +26,14 @@ Add `?date=YYYY-MM-DD` to any of the daily URLs to get the painting for a differ
 ## Set up on iPhone
 
 ### Option A: use my shortcut
-1. Open the [shortcut link](SHORTCUT_LINK_HERE) on your iPhone and tap **Add Shortcut**.
+1. Open the [shortcut link]([SHORTCUT_LINK_HERE](https://www.icloud.com/shortcuts/b8066f8a01594e0b85a759243f211c31)) on your iPhone and tap **Add Shortcut**.
 2. Run it once by hand. iOS will ask you to allow access to the URL and to your wallpaper. Tap **Always Allow**.
 3. Set up the daily automation (below).
 
 ### Option B: build it yourself
 In the **Shortcuts** app, make a new shortcut with these actions:
 
-1. **Get Contents of URL**: `https://wallpaper.example.com/iphone.jpg`
+1. **Get Contents of URL**: `https://daily-art-wallpaper.vercel.app/random/iphone.jpg`
 2. **Set Wallpaper Photo**: set the input to *Contents of URL*, pick which wallpaper to change (Lock Screen, Home Screen, or both), and tap the arrow to turn off **Show Preview**. Turning off **Crop to Subject** keeps the full painting.
 
 ### Make it run every morning
@@ -51,7 +49,7 @@ Tip: if a lock screen has photo shuffle or a widget layout you care about, make 
 ## Set up on Mac
 
 1. In **Shortcuts** on the Mac, make a new shortcut:
-   - **Get Contents of URL**: `https://wallpaper.example.com/mac.jpg`
+   - **Get Contents of URL**: `https://daily-art-wallpaper.vercel.app/random/mac.jpg`
    - **Set Wallpaper** (or **Set Desktop Picture** on older macOS): input *Contents of URL*, and choose your displays.
 2. To run it daily, add a **Time of Day** automation in Shortcuts if your macOS version has automations. On older versions, run it from a Calendar event alert, or with a `launchd` job that runs `shortcuts run "Daily Art Wallpaper"`.
 
