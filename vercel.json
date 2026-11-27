@@ -1,0 +1,12 @@
+{
+  "buildCommand": "node scripts/build-catalog.js",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/iphone.jpg", "destination": "/api/image?device=iphone" },
+    { "source": "/mac.jpg", "destination": "/api/image?device=mac" },
+    { "source": "/random/iphone.jpg", "destination": "/api/image?device=iphone&random=1" },
+    { "source": "/random/mac.jpg", "destination": "/api/image?device=mac&random=1" },
+    { "source": "/random", "destination": "/api/today?random=1" },
+    { "source": "/", "destination": "/api/today" }
+  ]
+}
