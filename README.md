@@ -11,7 +11,7 @@ and [iPhone](https://www.icloud.com/shortcuts/b8066f8a01594e0b85a759243f211c31)
 
 ## URLs
 
-Replace `wallpaper.example.com` with the deployment URL (mine: `DEPLOYMENT_URL_HERE`).
+Add these to the deployment URL (mine: `https://daily-art-wallpaper.vercel.app`).
 
 | URL | Returns |
 | --- | --- |
@@ -26,7 +26,7 @@ Add `?date=YYYY-MM-DD` to any of the daily URLs to get the painting for a differ
 ## Set up on iPhone
 
 ### Option A: use my shortcut
-1. Open the [shortcut link]([SHORTCUT_LINK_HERE](https://www.icloud.com/shortcuts/b8066f8a01594e0b85a759243f211c31)) on your iPhone and tap **Add Shortcut**.
+1. Open the [shortcut link](https://www.icloud.com/shortcuts/b8066f8a01594e0b85a759243f211c31) on your iPhone and tap **Add Shortcut**.
 2. Run it once by hand. iOS will ask you to allow access to the URL and to your wallpaper. Tap **Always Allow**.
 3. Set up the daily automation (below).
 
